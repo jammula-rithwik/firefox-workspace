@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workspace</title>
+<meta http-equiv="Content-Security-Policy" content="default-src chrome:; img-src chrome: https:; style-src chrome: 'unsafe-inline'; connect-src https://en.wikipedia.org https://www.youtube.com https://www.howtogeek.com; object-src 'none'">
+<link rel="stylesheet" href="chrome://workspace/content/workspace.css">
+</head>
+<body>
+<div id="top">
+  <b>Workspace</b><span id="clock"></span>
+  <div id="dock" title="Minimised panels: click to bring back"></div>
+  <button class="tbtn" id="addBtn" title="Add a panel for any website">＋ Panel</button>
+  <button class="tbtn" id="autoBtn" title="Give more room to the panels you use most">Auto-size</button>
+  <button class="tbtn" id="resetBtn" title="Put every panel back where it started">Reset layout</button>
+  <span id="status"></span>
+</div>
+<div id="stage"><div id="hint"><span></span></div></div>
+<div id="shield"></div>
+
+<dialog id="addDlg">
+  <form method="dialog">
+    <b>Add a panel</b>
+    <label for="addName">Name</label><input id="addName" placeholder="e.g. GitHub" required>
+    <label for="addUrl">Website address</label><input id="addUrl" placeholder="e.g. github.com" required>
+    <div class="presets" id="presets"></div>
+    <div class="row"><button class="tbtn" value="cancel" formnovalidate>Cancel</button><button class="tbtn on" value="ok">Add</button></div>
+  </form>
+</dialog>
+
+<script src="chrome://workspace/content/workspace.js"></script>
+</body>
+</html>
