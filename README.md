@@ -6,6 +6,8 @@ Wikipedia, YouTube, ChatGPT, X and How-To Geek, side by side. Other sites can be
 > Experimental. It runs with full browser privileges and may break after a Firefox update.
 > Read the code before installing.
 
+![Workspace with five panels](screenshots/workspace.png)
+
 ## Features
 
 - Each panel is a real browser view, so sites use their normal logins
@@ -14,6 +16,18 @@ Wikipedia, YouTube, ChatGPT, X and How-To Geek, side by side. Other sites can be
 - Minimise, maximise, refresh and go back in each panel
 - Auto-size gives more room to the panels you use most
 - The layout and added panels are saved
+
+## Screenshots
+
+Taken in a test browser with no accounts signed in.
+
+**Floating panel**
+
+![A Wikipedia panel floating over the layout](screenshots/floating.png)
+
+**Add any site**
+
+![The add panel dialog](screenshots/add-panel.png)
 
 ## How it works
 
@@ -39,12 +53,21 @@ Needs Windows and Firefox in `C:\Program Files\Mozilla Firefox`. Built against F
 The installer overwrites `mozilla.cfg` and `defaults\pref\autoconfig.js`. Do not use it on a
 managed computer, or if you already have your own autoconfig files.
 
-1. Close Firefox.
-2. Run `Install Workspace.cmd` and accept the administrator prompt.
-3. Open Firefox and press Ctrl+T.
+1. Download the zip from [Releases](https://github.com/jammula-rithwik/firefox-workspace/releases) and extract it.
+2. Close Firefox.
+3. Run `Install Workspace.cmd` and accept the administrator prompt.
+4. Open Firefox and press Ctrl+T.
 
 To remove it, close Firefox, run `Uninstall Workspace.cmd`, and reset the home page in
 Firefox settings.
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Development](docs/DEVELOPMENT.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Security](SECURITY.md)
+- [Changelog](CHANGELOG.md)
 
 ## Known limits
 
