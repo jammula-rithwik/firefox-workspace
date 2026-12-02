@@ -77,3 +77,7 @@ Firefox settings.
 - Logins with real accounts have not been fully tested.
 
 This project is not affiliated with Mozilla or any of the sites shown.
+
+## License
+
+[MIT](LICENSE) for the code. Site content shown in the screenshots belongs to its owners.
